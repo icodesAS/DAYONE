@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="map-title">
+  <title id="map-title">Street map of SCO 118, Sector 20, Panchkula 134116</title>
+  <rect width="800" height="600" fill="#121315" />
+
+  <!-- Subtle sector grid -->
+  <g stroke="#33363B" stroke-width="2" fill="none">
+    <path d="M 0 110 L 800 110" />
+    <path d="M 0 470 L 800 470" />
+    <path d="M 150 0 L 150 600" />
+    <path d="M 650 0 L 650 600" />
+  </g>
+
+  <!-- Main sector roads -->
+  <g stroke="#33363B" stroke-linecap="round" fill="none">
+    <path d="M 0 165 Q 380 140 800 180" stroke-width="18" />
+    <path d="M 110 0 L 145 600" stroke-width="16" />
+    <path d="M 240 315 L 590 315" stroke-width="14" />
+    <path d="M 590 165 L 590 470" stroke-width="10" />
+    <path d="M 240 165 L 240 470" stroke-width="10" />
+  </g>
+
+  <!-- Road centre lines -->
+  <g stroke="#1B1D20" stroke-width="2" fill="none">
+    <path d="M 0 165 Q 380 140 800 180" />
+    <path d="M 110 0 L 145 600" />
+    <path d="M 240 315 L 590 315" />
+  </g>
+
+  <!-- Gym building footprint -->
+  <rect x="380" y="248" width="92" height="52" rx="8" fill="#1B1D20" stroke="#F2511F" stroke-width="2" />
+
+  <!-- Pin marker -->
+  <circle cx="426" cy="274" r="14" fill="#F2511F" />
+  <circle cx="426" cy="274" r="5" fill="#121315" />
+
+  <!-- Road labels -->
+  <g fill="#A4A7AD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">
+    <text x="330" y="138">Dakshin Marg</text>
+    <text x="348" y="344">Sector 20 Market Rd</text>
+    <text x="48" y="360" transform="rotate(-93 48 360)">Zirakpur – Panchkula Hwy</text>
+    <text x="606" y="250">Sector 20 – 21 Rd</text>
+  </g>
+
+  <!-- Location label card -->
+  <rect x="296" y="376" width="278" height="66" rx="8" fill="#1B1D20" stroke="#33363B" stroke-width="1.5" />
+  <text x="316" y="403" fill="#F4F4F2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">DAY ONE Fitness</text>
+  <text x="316" y="426" fill="#A4A7AD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">SCO 118, Sector 20, Panchkula</text>
+</svg>
